@@ -1,0 +1,49 @@
+# Generated output (root-only: vendor build project sources remain visible).
+/build/
+/dist/
+__pycache__/
+*.py[cod]
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.exe
+*.dll
+*.scs
+*.zip
+*.7z
+*.rar
+*.dmp
+*.log
+# Downloaded proprietary extraction tool; vendored SDK/MinHook source stays included.
+/vendor/extractor/
+# Local credentials, editor state, saves, and internal development records.
+.env
+.env.*
+!.env.example
+/.vs/
+/.vscode/
+/.idea/
+/private/
+/internal/
+/research/
+/profiles/
+/steam_profiles/
+/saves/
+/docs/*plan*.md
+/docs/*design*.md
+/docs/progress*.md
+/docs/*research*
+/docs/*internal*
+# Public documentation is curated; retain local investigations without publishing them.
+/docs/*
+!/docs/building.md
+!/docs/testing.md
+!/docs/native-interface.md
+
+!/docs/source-layout.md
+
+!/docs/public-release.md
+
+!/docs/workshop-page.draft.bbcode.txt

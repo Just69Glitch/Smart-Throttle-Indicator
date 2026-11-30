@@ -1,0 +1,13 @@
+Smart Throttle Indicator third-party notices
+
+The top-level MIT license covers original Smart Throttle Indicator source and artwork only. It does not relicense the components or SCS layout described below.
+
+MinHook 1.3.4: copyright Tsuda Kageyu and contributors. BSD 2-clause license reproduced in vendor/minhook-1.3.4/LICENSE.txt (MinHook-LICENSE.txt in manual downloads). The source is used unmodified and compiled into the plugin.
+
+SCS Telemetry SDK 1.17: SCS Software. License reproduced in vendor/scs-sdk/sdk_license.txt (SCS-SDK-LICENSE.txt in manual downloads). Only the official API headers are used to build the plugin.
+
+Native adviser_tachometer.sii layout: copyright SCS Software. This mod patches the layout extracted from the user's installed ETS2 1.62.3.3 game assets. The game executable and SCS textures/models are not included. The SCS-derived UI layout remains SCS Software's copyrighted work; the pedal artwork is original.
+
+SCS archive extractor: official utility used during development. It is not included or needed to rebuild from the supplied stock layout, and is not a runtime dependency.
+
+Gameplay screenshots: captured by the project author from ETS2. Game imagery remains copyright SCS Software and its respective rights holders; screenshots are excluded from the project MIT licence and used to demonstrate the mod under SCS's content-sharing licence: https://www.scssoft.com/video_sharing_licence.pdf

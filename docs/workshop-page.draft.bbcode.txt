@@ -1,0 +1,57 @@
+[h1]Smart Throttle Indicator[/h1]
+
+An amber pedal icon in the stock speedometer indicator bar while Smart Throttle Control's full-throttle hold is engaged. Release the accelerator and the icon disappears, including its space in the shared bar.
+
+[h2]Required plugin — read before subscribing[/h2]
+
+[b]Subscribing installs the HUD package only. The matching native DLL is also required.[/b]
+
+Install the plugin once, then it loads automatically with ETS2. There is no companion application to run while playing. The indicator reads the existing throttle state; it does not change acceleration.
+
+[url=https://github.com/Just69Glitch/Smart-Throttle-Indicator/releases/download/v0.6.0/SmartThrottleIndicator-Workshop-Plugin-Setup-0.6.0.exe]Required plugin download and source[/url]
+
+[h2]Compatibility[/h2]
+[list]
+[*]ETS2 1.62.3.3s, exact executable build.
+[*]Windows x64 and DirectX 11.
+[*]Normal monitor play; VR is not supported.
+[*]Smart Throttle Control must be enabled in Controls.
+[*]Stock speedometer indicator layout. Other mods replacing adviser_tachometer.sii can conflict.
+[/list]
+
+The plugin refuses unsupported executable builds. A game update may require a new plugin release. Workshop updates the HUD package; the separately installed DLL must also match the supported game build.
+
+[h2]Installation[/h2]
+[olist]
+[*]Close ETS2 and subscribe to this Workshop item.
+[*]Use the matching plugin-only download linked above to install the DLL and settings. Do not use the standalone installer to add a second local HUD package.
+[*]Launch ETS2 and enable Smart Throttle Indicator in your career's Mod Manager. The game's SDK notice may appear.
+[*]Enable Smart Throttle Control in Controls. Double-tap the accelerator key and hold the second press to engage full throttle.
+[/olist]
+
+[h2]Settings[/h2]
+
+Close ETS2 before editing double_throttle_indicator.ini in the game's bin/win_x64/plugins folder.
+
+[list]
+[*]Hidden while inactive by default; an inactive gray icon is optional.
+[*]Active/inactive colors and opacity are configurable.
+[*]Position and scale follow the native widget.
+[*]Detailed diagnostic logging is off by default.
+[/list]
+
+[h2]Removal and saves[/h2]
+
+Disable this package and unsubscribe, then close ETS2 and use the plugin installer's Uninstall action to remove the DLL. The settings file can be retained.
+
+The mod adds no saved-world content and the plugin does not edit saves. Loading and saving the tested local career with both components removed, then reinstalling and loading it again, worked. ETS2 may show its missing-mod warning; the test continued normally after choosing Continue.
+
+If the DLL is missing or refuses the game build, the package cannot update or hide the indicator. Disable the HUD package while resolving the plugin problem.
+
+[h2]Support and credits[/h2]
+
+[url=https://github.com/Just69Glitch/Smart-Throttle-Indicator/issues]Source, support and release notes[/url]
+
+Author: [url=https://github.com/Just69Glitch]Just69Glitch[/url]. Original Smart Throttle Indicator code and artwork are MIT licensed. Redistributed copies must retain the copyright and license notice. SCS Software's layout and third-party components retain their own notices and terms.
+
+Unofficial community project. Not affiliated with or endorsed by SCS Software or Valve. Single-player testing only; multiplayer compatibility is not claimed.

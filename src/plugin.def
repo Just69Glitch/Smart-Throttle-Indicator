@@ -1,0 +1,4 @@
+LIBRARY double_throttle_indicator
+EXPORTS
+scs_telemetry_init
+scs_telemetry_shutdown

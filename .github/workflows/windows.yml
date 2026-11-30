@@ -1,0 +1,31 @@
+name: Windows build and non-GPU checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: windows-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build-test:
+    runs-on: windows-2025
+    timeout-minutes: 20
+    steps:
+      # Official actions/checkout v7.0.0, pinned to its verified release commit.
+      - uses: actions/checkout@9c091bb21b7c1c1d1991bb908d89e4e9dddfe3e0
+        with:
+          persist-credentials: false
+          path: source tree
+      # The hosted Windows image already supplies Python, MSVC, Windows SDK and .NET Framework.
+      # No dependency installation, download, publish or game/profile upload is performed.
+      - name: Build, test, validate release payload and checksums
+        shell: cmd
+        working-directory: source tree
+        run: tools\check.cmd
+      # DX11 hardware/WARP tests and supported ETS2 save/HUD lifecycle checks run locally.
+      # CI only exercises the SDK fake host and its strict real-DLL hash refusal.
